@@ -1,0 +1,478 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\dasboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:dasboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\dasboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:dasboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\detailsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:detailsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\historydetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:historydetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\historydetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:historydetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\detailsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:detailsearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\detailsearch.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:detailsearch.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\crypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:crypto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\dns_function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:dns_function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\fcreateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:fcreateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\detailsearch.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:detailsearch.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:map.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\connectdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:connectdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\dasboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:dasboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\fcreateprofile.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:fcreateprofile.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\fcreateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:fcreateprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\connectdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:connectdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|d:\\t\u00E0i li\u1EC7u h\u1ECDc\\lap_trinh_mang\\bao_cao\\nguyengiapanhkhoa_doan_dns_app_v1\\doaanltm\\prj_cuoiky_ltm\\forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319D9404-7933-4468-997D-0208886742BE}|prj_cuoiky_ltm.csproj|solutionrelative:forgetpassword.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\source_Code\\C#\\wform\\doaanLTM\\ConsoleApp1\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 208,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Map.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Map.cs",
+              "RelativeDocumentMoniker": "Map.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Map.cs",
+              "RelativeToolTip": "Map.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAEwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T02:56:51.057Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "historyDetail.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\historyDetail.cs",
+              "RelativeDocumentMoniker": "historyDetail.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\historyDetail.cs",
+              "RelativeToolTip": "historyDetail.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAArwEAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:22:10.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DetailSearch.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DetailSearch.cs",
+              "RelativeDocumentMoniker": "DetailSearch.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DetailSearch.cs",
+              "RelativeToolTip": "DetailSearch.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:21:21.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DATABASE.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DATABASE.cs",
+              "RelativeDocumentMoniker": "DATABASE.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DATABASE.cs",
+              "RelativeToolTip": "DATABASE.cs",
+              "ViewState": "AgIAAN0CAAAAAAAAAAArwPECAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:53:11.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dasboard.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\dasboard.cs",
+              "RelativeDocumentMoniker": "dasboard.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\dasboard.cs",
+              "RelativeToolTip": "dasboard.cs",
+              "ViewState": "AgIAANgBAAAAAAAAAAAAAN8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:39:54.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DetailSearch.Designer.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DetailSearch.Designer.cs",
+              "RelativeDocumentMoniker": "DetailSearch.Designer.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DetailSearch.Designer.cs",
+              "RelativeToolTip": "DetailSearch.Designer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:21:11.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\source_Code\\C#\\wform\\doaanLTM\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\ConsoleApp1\\Program.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T08:24:25.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DNS_FUNCTION.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DNS_FUNCTION.cs",
+              "RelativeDocumentMoniker": "DNS_FUNCTION.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DNS_FUNCTION.cs",
+              "RelativeToolTip": "DNS_FUNCTION.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:52:14.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Crypto.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Crypto.cs",
+              "RelativeDocumentMoniker": "Crypto.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Crypto.cs",
+              "RelativeToolTip": "Crypto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:53:15.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:53:22.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DetailSearch.resx",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DetailSearch.resx",
+              "RelativeDocumentMoniker": "DetailSearch.resx",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DetailSearch.resx",
+              "RelativeToolTip": "DetailSearch.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-19T03:13:55.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "fcreateProfile.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\fcreateProfile.cs",
+              "RelativeDocumentMoniker": "fcreateProfile.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\fcreateProfile.cs",
+              "RelativeToolTip": "fcreateProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:42:41.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Login.Designer.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Login.Designer.cs",
+              "RelativeDocumentMoniker": "Login.Designer.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Login.Designer.cs",
+              "RelativeToolTip": "Login.Designer.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwEgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:56:11.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "fcreateProfile.Designer.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\fcreateProfile.Designer.cs",
+              "RelativeDocumentMoniker": "fcreateProfile.Designer.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\fcreateProfile.Designer.cs",
+              "RelativeToolTip": "fcreateProfile.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwDcBAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T12:39:57.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "dasboard.Designer.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\dasboard.Designer.cs",
+              "RelativeDocumentMoniker": "dasboard.Designer.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\dasboard.Designer.cs",
+              "RelativeToolTip": "dasboard.Designer.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAawBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T13:36:22.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Login.cs",
+              "RelativeToolTip": "Login.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAawCcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:34:40.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Register.cs",
+              "RelativeDocumentMoniker": "Register.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Register.cs",
+              "RelativeToolTip": "Register.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAApwCsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:16:41.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ConnectDB.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\ConnectDB.cs",
+              "RelativeDocumentMoniker": "ConnectDB.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\ConnectDB.cs",
+              "RelativeToolTip": "ConnectDB.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAawBMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:07:34.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ForgetPassword.cs",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\ForgetPassword.cs",
+              "RelativeDocumentMoniker": "ForgetPassword.cs",
+              "ToolTip": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\ForgetPassword.cs",
+              "RelativeToolTip": "ForgetPassword.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:13:35.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "historyDetail.cs [Design]",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\historyDetail.cs",
+              "RelativeDocumentMoniker": "historyDetail.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\historyDetail.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\historyDetail.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T04:08:16.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dasboard.cs [Design]",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\dasboard.cs",
+              "RelativeDocumentMoniker": "dasboard.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\dasboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\dasboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T07:16:28.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DetailSearch.cs [Design]",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\DetailSearch.cs",
+              "RelativeDocumentMoniker": "DetailSearch.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\DetailSearch.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\DetailSearch.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:00:42.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "fcreateProfile.cs [Design]",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\fcreateProfile.cs",
+              "RelativeDocumentMoniker": "fcreateProfile.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\fcreateProfile.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\fcreateProfile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:29:26.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ForgetPassword.cs [Design]",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\ForgetPassword.cs",
+              "RelativeDocumentMoniker": "ForgetPassword.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\ForgetPassword.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\ForgetPassword.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T09:36:32.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\Login.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T11:34:37.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Map.cs [Design]",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Map.cs",
+              "RelativeDocumentMoniker": "Map.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\Map.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\Map.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T02:56:34.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Register.cs [Design]",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\Register.cs",
+              "RelativeDocumentMoniker": "Register.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\Register.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\Register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:16:33.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ConnectDB.cs [Design]",
+              "DocumentMoniker": "D:\\t\u00E0i li\u1EC7u h\u1ECDc\\Lap_Trinh_mang\\bao_cao\\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\\doaanLTM\\prj_cuoiky_ltm\\ConnectDB.cs",
+              "RelativeDocumentMoniker": "ConnectDB.cs",
+              "ToolTip": "D:\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\ConnectDB.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\source_Code\\C#\\wform\\doaanLTM\\prj_cuoiky_ltm\\ConnectDB.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T12:07:32.003Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 179,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

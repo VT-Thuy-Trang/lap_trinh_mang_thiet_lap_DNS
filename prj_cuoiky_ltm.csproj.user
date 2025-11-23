@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="ConnectDB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="dasboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DetailSearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="fcreateProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ForgetPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="historyDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Map.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
