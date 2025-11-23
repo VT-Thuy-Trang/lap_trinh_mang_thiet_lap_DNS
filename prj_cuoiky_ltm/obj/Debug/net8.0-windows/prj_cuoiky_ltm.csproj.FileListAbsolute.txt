@@ -1,0 +1,87 @@
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.csproj.AssemblyReference.cache
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.ConnectDB.resources
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.dasboard.resources
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.csproj.GenerateResource.cache
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.GeneratedMSBuildEditorConfig.editorconfig
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.AssemblyInfoInputs.cache
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.AssemblyInfo.cs
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.csproj.CoreCompileInputs.cache
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.exe
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.deps.json
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.runtimeconfig.json
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.pdb
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Oracle.ManagedDataAccess.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\System.DirectoryServices.Protocols.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoi.4A2EFD8B.Up2Date
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\refint\prj_cuoiky_ltm.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.pdb
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.genruntimeconfig.cache
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\ref\prj_cuoiky_ltm.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.Login.resources
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.ForgetPassword.resources
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.Register.resources
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.DetailSearch.resources
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.fcreateProfile.resources
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\DnsClient.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.xml
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.xml
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.xml
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.Map.resources
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.sourcelink.json
+D:\source_Code\C#\wform\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.historyDetail.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\refint\prj_cuoiky_ltm.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.pdb
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win-x86\native\WebView2Loader.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win-x64\native\WebView2Loader.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win-arm64\native\WebView2Loader.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.exe
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.deps.json
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.runtimeconfig.json
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\prj_cuoiky_ltm.pdb
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\DnsClient.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Oracle.ManagedDataAccess.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\System.DirectoryServices.Protocols.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\linux\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\osx\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.DirectoryServices.Protocols.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.dll
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Core.xml
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.WinForms.xml
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\bin\Debug\net8.0-windows\Microsoft.Web.WebView2.Wpf.xml
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.csproj.AssemblyReference.cache
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.ConnectDB.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.dasboard.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.DetailSearch.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.fcreateProfile.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.ForgetPassword.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.historyDetail.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.Login.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.Map.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.Register.resources
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.csproj.GenerateResource.cache
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.GeneratedMSBuildEditorConfig.editorconfig
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.AssemblyInfoInputs.cache
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.AssemblyInfo.cs
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.csproj.CoreCompileInputs.cache
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoi.4A2EFD8B.Up2Date
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\prj_cuoiky_ltm.genruntimeconfig.cache
+D:\tài liệu học\Lap_Trinh_mang\bao_cao\NguyenGiapAnhKhoa_doAn_DNS_APP_v1\doaanLTM\prj_cuoiky_ltm\obj\Debug\net8.0-windows\ref\prj_cuoiky_ltm.dll
